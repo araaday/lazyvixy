@@ -1,0 +1,27 @@
+{
+  "default": {
+    "point_left": "previous_tab",
+    "point_right": "next_tab",
+    "two_fists": "create_profile"
+  },
+  "apps": {
+    "com.apple.Terminal": {
+      "point_left": ["cmd", "shift", "["],
+      "point_right": ["cmd", "shift", "]"]
+    },
+    "org.mozilla.firefox": {
+      "point_left": ["ctrl", "shift", "tab"],
+      "point_right": ["ctrl", "tab"]
+    }
+  },
+  "sites": {
+    "youtube.com": {
+      "point_left": ["ctrl", "shift", "tab"],
+      "point_right": ["ctrl", "tab"]
+    },
+    "chatgpt.com": {
+      "point_left": ["ctrl", "shift", "tab"],
+      "point_right": ["ctrl", "tab"]
+    }
+  }
+}
