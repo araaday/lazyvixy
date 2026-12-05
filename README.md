@@ -1,8 +1,10 @@
 # lazyvixy
 
-A notch-blended macOS hand-gesture controller and real-time **Gemini Live** voice + vision assistant.
+> [!TIP]
+> ### 🌐 Live Showcase & Interactive Demo: **[https://lazyvixy.vercel.app/](https://lazyvixy.vercel.app/)**
+> Visit **[lazyvixy.vercel.app](https://lazyvixy.vercel.app/)** for the interactive visual walkthrough of every gesture, notch mode, and voice command.
 
-> Open [`index.html`](index.html) in any browser for an interactive visual overview of the app.
+A notch-blended macOS hand-gesture controller and real-time **Gemini Live** voice + vision assistant.
 
 `lazyvixy` lives inside the MacBook notch strip — taking zero extra vertical space until you hover or click it — and lets you scroll, move your cursor, click, run custom per-app/per-site shortcuts, or talk to a live visual assistant that sees what you're pointing at and controls your Mac.
 
